@@ -1,0 +1,23 @@
+[
+  { "text": "color.text.primary", "on": "color.bg.canvas", "min": 4.5 },
+  { "text": "color.text.primary", "on": "color.bg.surface", "min": 4.5 },
+  { "text": "color.text.primary", "on": "color.bg.raised", "min": 4.5 },
+  { "text": "color.text.primary", "on": "color.bg.sunken", "min": 4.5 },
+  { "text": "color.text.secondary", "on": "color.bg.canvas", "min": 4.5 },
+  { "text": "color.text.secondary", "on": "color.bg.surface", "min": 4.5 },
+  { "text": "color.text.secondary", "on": "color.bg.sunken", "min": 4.5 },
+  { "text": "color.text.tertiary", "on": "color.bg.surface", "min": 4.5 },
+  { "text": "color.text.inverse", "on": "color.bg.inverse", "min": 4.5 },
+  { "text": "color.text.link", "on": "color.bg.canvas", "min": 4.5 },
+  { "text": "color.text.link", "on": "color.bg.surface", "min": 4.5 },
+  { "text": "color.text.onAccent", "on": "color.accent.default", "min": 4.5 },
+  { "text": "color.text.onAccent", "on": "color.accent.hover", "min": 4.5 },
+  { "text": "color.accent.default", "on": "color.bg.surface", "min": 3 },
+  { "text": "color.border.strong", "on": "color.bg.surface", "min": 3 },
+  { "text": "color.border.focus", "on": "color.bg.surface", "min": 3 },
+  { "text": "color.border.focus", "on": "color.bg.canvas", "min": 3 },
+  { "text": "color.status.danger.text", "on": "color.status.danger.bg", "min": 4.5 },
+  { "text": "color.status.success.text", "on": "color.status.success.bg", "min": 4.5 },
+  { "text": "color.status.warning.text", "on": "color.status.warning.bg", "min": 4.5 },
+  { "text": "color.status.danger.text", "on": "color.bg.surface", "min": 4.5 }
+]

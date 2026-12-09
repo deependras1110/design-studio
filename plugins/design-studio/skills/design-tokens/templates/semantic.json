@@ -1,0 +1,55 @@
+{
+  "$description": "Semantic tokens: what each value is for. Product code uses these names. Light mode values; dark overrides are in semantic.dark.json.",
+  "color": {
+    "$type": "color",
+    "bg": {
+      "canvas": { "$value": "{color.neutral.50}", "$description": "The page behind everything." },
+      "surface": { "$value": "{color.neutral.0}", "$description": "Cards, panels, inputs." },
+      "raised": { "$value": "{color.neutral.0}", "$description": "Menus, dialogs, popovers." },
+      "sunken": { "$value": "{color.neutral.100}", "$description": "Wells, code blocks, table headers." },
+      "inverse": { "$value": "{color.neutral.900}" }
+    },
+    "text": {
+      "primary": { "$value": "{color.neutral.900}" },
+      "secondary": { "$value": "{color.neutral.600}" },
+      "tertiary": { "$value": "{color.neutral.500}", "$description": "Placeholders and hints. Not for anything a person must read." },
+      "inverse": { "$value": "{color.neutral.50}" },
+      "link": { "$value": "{color.brand.700}" },
+      "onAccent": { "$value": "{color.neutral.0}" }
+    },
+    "border": {
+      "subtle": { "$value": "{color.neutral.200}", "$description": "Dividers. Decorative only." },
+      "default": { "$value": "{color.neutral.300}" },
+      "strong": { "$value": "{color.neutral.500}", "$description": "Input outlines: must reach 3:1 against the surface." },
+      "focus": { "$value": "{color.brand.500}" }
+    },
+    "accent": {
+      "default": { "$value": "{color.brand.600}" },
+      "hover": { "$value": "{color.brand.700}" },
+      "active": { "$value": "{color.brand.800}" },
+      "subtle": { "$value": "{color.brand.50}" }
+    },
+    "status": {
+      "danger": { "bg": { "$value": "{color.red.100}" }, "text": { "$value": "{color.red.700}" }, "solid": { "$value": "{color.red.600}" } },
+      "success": { "bg": { "$value": "{color.green.100}" }, "text": { "$value": "{color.green.700}" }, "solid": { "$value": "{color.green.600}" } },
+      "warning": { "bg": { "$value": "{color.amber.100}" }, "text": { "$value": "{color.amber.700}" }, "solid": { "$value": "{color.amber.600}" } }
+    }
+  },
+  "type": {
+    "$type": "typography",
+    "display": { "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.3xl}", "fontWeight": "{font.weight.bold}", "lineHeight": "{font.leading.tight}", "letterSpacing": "-0.02em" } },
+    "title": { "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.xl}", "fontWeight": "{font.weight.bold}", "lineHeight": "{font.leading.snug}", "letterSpacing": "-0.01em" } },
+    "body": { "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.md}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.leading.normal}", "letterSpacing": "0" } },
+    "label": { "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.sm}", "fontWeight": "{font.weight.medium}", "lineHeight": "{font.leading.snug}", "letterSpacing": "0" } },
+    "caption": { "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.xs}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.leading.snug}", "letterSpacing": "0.01em" } }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "raised": {
+      "$value": [
+        { "color": { "colorSpace": "oklch", "components": [0.21, 0.01, 255], "alpha": 0.08 }, "offsetX": "0", "offsetY": "1px", "blur": "2px", "spread": "0" },
+        { "color": { "colorSpace": "oklch", "components": [0.21, 0.01, 255], "alpha": 0.1 }, "offsetX": "0", "offsetY": "8px", "blur": "24px", "spread": "-4px" }
+      ]
+    }
+  }
+}

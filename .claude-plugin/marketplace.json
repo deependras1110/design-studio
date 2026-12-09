@@ -1,0 +1,14 @@
+{
+  "name": "studio",
+  "description": "Personal plugins for brand and design work on software projects.",
+  "owner": {
+    "name": "Deep"
+  },
+  "plugins": [
+    {
+      "name": "design-studio",
+      "source": "./plugins/design-studio",
+      "description": "Brand and design system skills: strategy, voice, visual identity, tokens, flows, components, screens, critique and documentation."
+    }
+  ]
+}
