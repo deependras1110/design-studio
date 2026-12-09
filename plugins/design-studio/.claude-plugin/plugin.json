@@ -2,5 +2,6 @@
   "name": "design-studio",
   "version": "0.1.0",
   "description": "Brand and design system skills: strategy, voice, visual identity, tokens, flows, components, screens, critique and documentation.",
+  "license": "MIT",
   "author": { "name": "Deep" }
 }
